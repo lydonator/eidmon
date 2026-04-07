@@ -1,0 +1,12 @@
+{
+    "required": true,
+    "package": "com.eidmon.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "mixins": [
+        "EntityAccessor",
+        "EntityCreationMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
