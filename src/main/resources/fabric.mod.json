@@ -5,7 +5,10 @@
     "name": "Entity ID Overflow Monitor",
     "description": "Monitors the Entity ID counter and triggers actions at configurable thresholds for Entity ID Suppression",
     "authors": ["lydosr"],
-    "contact": {},
+    "contact": {
+        "sources": "https://github.com/lydonator/eidmon",
+        "issues": "https://github.com/lydonator/eidmon/issues"
+    },
     "license": "MIT",
     "environment": "*",
     "entrypoints": {
